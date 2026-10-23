@@ -33,4 +33,13 @@ SAM ViT-H 官方权重下载地址：
 
 ## 环境
 
+为减少文件数量，本地 `.venv` 已在清理时移除。需要运行时重新创建：
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m pip install -e .
+```
+
 依赖记录在 `requirements.txt`。原项目通过 `setup.py` 安装 `segment_anything` 包。
