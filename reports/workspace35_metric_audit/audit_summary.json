@@ -1,0 +1,15 @@
+{
+  "metric_files": 67,
+  "evaluation_rows": 78,
+  "preferred_model_rows": 78,
+  "skipped": [],
+  "outputs": [
+    "all_model_class123_metrics.csv",
+    "preferred_evaluation_class123_metrics.csv",
+    "top30_by_merged_f1.csv",
+    "validation_class123_metrics.csv",
+    "test_class123_metrics.csv",
+    "validation_variant_class123_metrics.csv",
+    "best_validation_by_workspace.csv"
+  ]
+}

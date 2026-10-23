@@ -1,0 +1,406 @@
+{
+  "experiment": "workspace33_clean_12class",
+  "source_annotations": "E:\\code_python\\orbook\\segment-anything\\workspace30_total_slca_hsi_911\\annotations\\annotations.geojson",
+  "source_features": "E:\\code_python\\orbook\\segment-anything\\workspace30_total_slca_hsi_911\\dataset\\multilevel_features.npz",
+  "region_shapefiles": [
+    "F:\\桌面\\数据\\filed1\\filed1\\filed1.shp",
+    "F:\\桌面\\数据\\field3-P1\\10.20\\10.20Part1.shp",
+    "F:\\桌面\\数据\\field3-P2\\field3-P2\\New_Shapefile.shp",
+    "F:\\桌面\\数据\\field3-P3\\3033.shp"
+  ],
+  "region_bounds": [
+    415928.8428415898,
+    3276607.9480024017,
+    447365.69088152796,
+    3335186.771984527
+  ],
+  "region_resolution": 10.0,
+  "region_overlap_threshold": 0.5,
+  "region_skipped_geometries": {
+    "F:\\桌面\\数据\\filed1\\filed1\\filed1.shp": [],
+    "F:\\桌面\\数据\\field3-P1\\10.20\\10.20Part1.shp": [],
+    "F:\\桌面\\数据\\field3-P2\\field3-P2\\New_Shapefile.shp": [],
+    "F:\\桌面\\数据\\field3-P3\\3033.shp": []
+  },
+  "rules": {
+    "allowed_source_categories": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "final_class_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "remove_class_1_2_3_in_field1_field3": true,
+    "drop_class_6": true,
+    "merge_map": {},
+    "drop_other_classes": true
+  },
+  "annotations": {
+    "source_features": 14559,
+    "retained_features": 12249,
+    "field1_field3_category_counts": {
+      "1": 61,
+      "2": 10,
+      "3": 52,
+      "4": 71,
+      "5": 61,
+      "6": 83,
+      "7": 337,
+      "8": 147,
+      "9": 107,
+      "10": 33,
+      "11": 30,
+      "12": 2
+    },
+    "skipped": {
+      "field1_field3_class_1_2_3": 123,
+      "other_class": 2187
+    },
+    "region_category_counts": [
+      {
+        "region": "field1_field3",
+        "source_category": 1,
+        "annotations": 61
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 2,
+        "annotations": 10
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 3,
+        "annotations": 52
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 4,
+        "annotations": 71
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 5,
+        "annotations": 61
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 6,
+        "annotations": 83
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 7,
+        "annotations": 337
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 8,
+        "annotations": 147
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 9,
+        "annotations": 107
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 10,
+        "annotations": 33
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 11,
+        "annotations": 30
+      },
+      {
+        "region": "field1_field3",
+        "source_category": 12,
+        "annotations": 2
+      },
+      {
+        "region": "other",
+        "source_category": 1,
+        "annotations": 1468
+      },
+      {
+        "region": "other",
+        "source_category": 2,
+        "annotations": 380
+      },
+      {
+        "region": "other",
+        "source_category": 3,
+        "annotations": 2900
+      },
+      {
+        "region": "other",
+        "source_category": 4,
+        "annotations": 303
+      },
+      {
+        "region": "other",
+        "source_category": 5,
+        "annotations": 167
+      },
+      {
+        "region": "other",
+        "source_category": 6,
+        "annotations": 2104
+      },
+      {
+        "region": "other",
+        "source_category": 7,
+        "annotations": 1652
+      },
+      {
+        "region": "other",
+        "source_category": 8,
+        "annotations": 1875
+      },
+      {
+        "region": "other",
+        "source_category": 9,
+        "annotations": 2492
+      },
+      {
+        "region": "other",
+        "source_category": 10,
+        "annotations": 106
+      },
+      {
+        "region": "other",
+        "source_category": 11,
+        "annotations": 2
+      },
+      {
+        "region": "other",
+        "source_category": 12,
+        "annotations": 89
+      },
+      {
+        "region": "other",
+        "source_category": 13,
+        "annotations": 27
+      }
+    ]
+  },
+  "samples": {
+    "source_samples": 12535,
+    "retained_samples": 11624,
+    "retained_groups": 4507,
+    "feature_dim": 16016,
+    "class_counts": {
+      "1": 2520,
+      "2": 753,
+      "3": 2291,
+      "4": 214,
+      "5": 120,
+      "7": 2069,
+      "8": 1625,
+      "9": 984,
+      "10": 388,
+      "11": 485,
+      "12": 135,
+      "13": 40
+    },
+    "dropped": {
+      "field1_field3_class_1_2_3": 185,
+      "other_class": 726
+    },
+    "dropped_by_reason_and_category": {
+      "field1_field3_class_1_2_3:1": 79,
+      "field1_field3_class_1_2_3:2": 15,
+      "field1_field3_class_1_2_3:3": 91,
+      "other_class:6": 726
+    }
+  },
+  "split": {
+    "train_samples": 9301,
+    "validation_samples": 1161,
+    "test_samples": 1162,
+    "train_groups": 3607,
+    "validation_groups": 450,
+    "test_groups": 450,
+    "rows": [
+      {
+        "category": 1,
+        "groups": 923,
+        "train_groups": 739,
+        "validation_groups": 92,
+        "test_groups": 92,
+        "samples": 2520,
+        "train_samples": 2015,
+        "validation_samples": 252,
+        "test_samples": 253
+      },
+      {
+        "category": 2,
+        "groups": 218,
+        "train_groups": 174,
+        "validation_groups": 22,
+        "test_groups": 22,
+        "samples": 753,
+        "train_samples": 603,
+        "validation_samples": 75,
+        "test_samples": 75
+      },
+      {
+        "category": 3,
+        "groups": 985,
+        "train_groups": 789,
+        "validation_groups": 98,
+        "test_groups": 98,
+        "samples": 2291,
+        "train_samples": 1832,
+        "validation_samples": 229,
+        "test_samples": 230
+      },
+      {
+        "category": 4,
+        "groups": 98,
+        "train_groups": 78,
+        "validation_groups": 10,
+        "test_groups": 10,
+        "samples": 214,
+        "train_samples": 172,
+        "validation_samples": 21,
+        "test_samples": 21
+      },
+      {
+        "category": 5,
+        "groups": 50,
+        "train_groups": 40,
+        "validation_groups": 5,
+        "test_groups": 5,
+        "samples": 120,
+        "train_samples": 96,
+        "validation_samples": 12,
+        "test_samples": 12
+      },
+      {
+        "category": 7,
+        "groups": 848,
+        "train_groups": 678,
+        "validation_groups": 85,
+        "test_groups": 85,
+        "samples": 2069,
+        "train_samples": 1654,
+        "validation_samples": 207,
+        "test_samples": 208
+      },
+      {
+        "category": 8,
+        "groups": 470,
+        "train_groups": 376,
+        "validation_groups": 47,
+        "test_groups": 47,
+        "samples": 1625,
+        "train_samples": 1302,
+        "validation_samples": 163,
+        "test_samples": 160
+      },
+      {
+        "category": 9,
+        "groups": 712,
+        "train_groups": 570,
+        "validation_groups": 71,
+        "test_groups": 71,
+        "samples": 984,
+        "train_samples": 788,
+        "validation_samples": 98,
+        "test_samples": 98
+      },
+      {
+        "category": 10,
+        "groups": 89,
+        "train_groups": 71,
+        "validation_groups": 9,
+        "test_groups": 9,
+        "samples": 388,
+        "train_samples": 310,
+        "validation_samples": 39,
+        "test_samples": 39
+      },
+      {
+        "category": 11,
+        "groups": 31,
+        "train_groups": 25,
+        "validation_groups": 3,
+        "test_groups": 3,
+        "samples": 485,
+        "train_samples": 389,
+        "validation_samples": 48,
+        "test_samples": 48
+      },
+      {
+        "category": 12,
+        "groups": 62,
+        "train_groups": 50,
+        "validation_groups": 6,
+        "test_groups": 6,
+        "samples": 135,
+        "train_samples": 108,
+        "validation_samples": 13,
+        "test_samples": 14
+      },
+      {
+        "category": 13,
+        "groups": 21,
+        "train_groups": 17,
+        "validation_groups": 2,
+        "test_groups": 2,
+        "samples": 40,
+        "train_samples": 32,
+        "validation_samples": 4,
+        "test_samples": 4
+      }
+    ],
+    "strategy": "annotation-group-isolated stratified 9/1/1"
+  },
+  "level_dims": {
+    "patch_mean": 1280,
+    "patch_max": 1280,
+    "block01_mean": 1280,
+    "block01_max": 1280,
+    "block08_mean": 1280,
+    "block08_max": 1280,
+    "block16_mean": 1280,
+    "block16_max": 1280,
+    "block24_mean": 1280,
+    "block24_max": 1280,
+    "block32_mean": 1280,
+    "block32_max": 1280,
+    "neck_mean": 256,
+    "neck_max": 256,
+    "hsi_mean": 72,
+    "hsi_std": 72
+  },
+  "outputs": {
+    "annotations": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\annotations\\annotations_filtered.geojson",
+    "region_mask": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\annotations\\field1_field3_region_mask.tif",
+    "features": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\dataset\\multilevel_features.npz",
+    "split_indices": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\splits\\split_indices.npz",
+    "group_split": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\splits\\group_split.csv"
+  }
+}

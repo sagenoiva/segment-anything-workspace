@@ -1,0 +1,42 @@
+{
+  "valid_pixels": 17567488,
+  "valid_fraction": 0.45929747086730427,
+  "coverage_val_pixels": 17402271,
+  "coverage_fraction_of_valid": 0.9905952974039316,
+  "mean_confidence_on_valid": 0.618848443031311,
+  "class_pixel_counts": {
+    "1": 5884080,
+    "2": 1241211,
+    "3": 2469293,
+    "4": 203405,
+    "5": 187055,
+    "7": 1832294,
+    "8": 3531134,
+    "9": 558459,
+    "10": 1256455,
+    "11": 179081,
+    "12": 49891,
+    "13": 9913
+  },
+  "seam_metrics": {
+    "vertical": {
+      "compared_pixels": 34027,
+      "mismatch_pixels": 1204,
+      "mismatch_ratio": 0.035383665912363714
+    },
+    "horizontal": {
+      "compared_pixels": 33824,
+      "mismatch_pixels": 1061,
+      "mismatch_ratio": 0.031368259224219486
+    }
+  },
+  "outputs": {
+    "classes": "full_predicted_classes_masked.tif",
+    "confidence": "full_confidence_masked.tif",
+    "instances": "full_instance_ids_masked.tif",
+    "valid_mask": "valid_data_mask.tif",
+    "class_map": "full_class_map_masked.png",
+    "overlay": "full_overlay_60pct_masked.png",
+    "panel": "full_prediction_panel_masked.png"
+  }
+}

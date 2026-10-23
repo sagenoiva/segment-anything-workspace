@@ -1,0 +1,833 @@
+{
+  "mode": "raw_rgb_mask",
+  "k": 5,
+  "encoder": "raw_rgb",
+  "total_objects": 128,
+  "overall_accuracy": 0.90625,
+  "skipped_empty": 0,
+  "per_class": {
+    "房屋": {
+      "class_id": 0,
+      "count": 19,
+      "correct": 18,
+      "accuracy": 0.9473684210526315
+    },
+    "水域": {
+      "class_id": 1,
+      "count": 10,
+      "correct": 9,
+      "accuracy": 0.9
+    },
+    "树木": {
+      "class_id": 2,
+      "count": 27,
+      "correct": 19,
+      "accuracy": 0.7037037037037037
+    },
+    "田埂": {
+      "class_id": 3,
+      "count": 31,
+      "correct": 31,
+      "accuracy": 1.0
+    },
+    "耕地": {
+      "class_id": 4,
+      "count": 41,
+      "correct": 39,
+      "accuracy": 0.9512195121951219
+    }
+  },
+  "confusion": {
+    "0": {
+      "0": 18,
+      "2": 1
+    },
+    "1": {
+      "1": 9,
+      "2": 1
+    },
+    "2": {
+      "2": 19,
+      "4": 7,
+      "1": 1
+    },
+    "3": {
+      "3": 31
+    },
+    "4": {
+      "4": 39,
+      "2": 1,
+      "3": 1
+    }
+  },
+  "records": [
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 1,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 2,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 3,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 4,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 5,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 6,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 7,
+      "actual": 0,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 8,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 9,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 10,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 11,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 12,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 13,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 14,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 15,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 16,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 17,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 18,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 19,
+      "actual": 0,
+      "predicted": 0
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 20,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 21,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 22,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 23,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 24,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 25,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 26,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 27,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 28,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 29,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 30,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 31,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 32,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 33,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 34,
+      "actual": 2,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 35,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 36,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 37,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 38,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 39,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 40,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 41,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 42,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 43,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 44,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 45,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 46,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 47,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 48,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c004.tif",
+      "ann_id": 49,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 1,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 2,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 5,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 7,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 8,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 9,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 10,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 11,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 12,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 13,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 14,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 15,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 17,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 18,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 19,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 20,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c005.tif",
+      "ann_id": 22,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 1,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 2,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 3,
+      "actual": 1,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 4,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 5,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 6,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 7,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 8,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 9,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 10,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 11,
+      "actual": 2,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 12,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 13,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 14,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 15,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 16,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 17,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 18,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 19,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 20,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 21,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 22,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 23,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 24,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 25,
+      "actual": 4,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 26,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 27,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 28,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 29,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 30,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 31,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 32,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 33,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 34,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 35,
+      "actual": 4,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c006.tif",
+      "ann_id": 36,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 1,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 2,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 3,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 4,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 5,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 6,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 7,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 8,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 9,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 10,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 11,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 12,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 13,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 14,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 15,
+      "actual": 3,
+      "predicted": 3
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 16,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 17,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 18,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 19,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 20,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 21,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 22,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 23,
+      "actual": 4,
+      "predicted": 4
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 24,
+      "actual": 1,
+      "predicted": 1
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 25,
+      "actual": 2,
+      "predicted": 2
+    },
+    {
+      "image": "tile_r000_c007.tif",
+      "ann_id": 26,
+      "actual": 2,
+      "predicted": 2
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "experiment": "workspace31_clean_1237",
+  "dataset": {
+    "source": "workspace30_total_slca_hsi_911",
+    "samples": 8253,
+    "groups": 3067,
+    "feature_dim": 16016,
+    "class_values": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "class_counts": {
+      "1": 2520,
+      "2": 753,
+      "3": 2291,
+      "7": 2689
+    },
+    "rules": [
+      "Remove classes 1, 2, and 3 inside field1 and field3.",
+      "Drop class 6.",
+      "Merge source classes 11 and 12 into class 7.",
+      "Drop classes 4, 5, 8, 9, 10, and 13."
+    ]
+  },
+  "split": {
+    "strategy": "annotation-group-isolated stratified 9:1:1",
+    "training": {
+      "samples": 6602,
+      "groups": 2455
+    },
+    "validation": {
+      "samples": 825,
+      "groups": 306
+    },
+    "test": {
+      "samples": 826,
+      "groups": 306
+    }
+  },
+  "model": {
+    "architecture": "slca_multilevel_sam_hsi",
+    "parameters": 2575653,
+    "best_epoch": 15,
+    "actual_epochs": 47,
+    "metrics": {
+      "training": {
+        "accuracy": 0.9866707058467131,
+        "balanced_accuracy": 0.9877948929711093,
+        "macro_f1": 0.9850294673507028
+      },
+      "validation": {
+        "accuracy": 0.8703030303030304,
+        "balanced_accuracy": 0.8442518262046353,
+        "macro_f1": 0.8449890463565936
+      },
+      "test": {
+        "accuracy": 0.8571428571428571,
+        "balanced_accuracy": 0.8256650541757615,
+        "macro_f1": 0.8215329707930898
+      }
+    }
+  },
+  "unlabeled_prediction": {
+    "tiles": 9,
+    "masks": 3355,
+    "mean_confidence": 0.8385212024052938,
+    "predicted_mask_counts": {
+      "1": 722,
+      "2": 440,
+      "3": 418,
+      "7": 1775
+    }
+  },
+  "outputs": {
+    "features": "workspace31_clean_1237/dataset/multilevel_features.npz",
+    "model": "workspace31_clean_1237/model/slca_multilevel_911.pt",
+    "metrics": "workspace31_clean_1237/model/metrics.json",
+    "split_indices": "workspace31_clean_1237/model/split_indices.npz",
+    "prediction_overview": "workspace31_clean_1237/unlabeled_prediction/unlabeled_top_middle_bottom_overview.png",
+    "prediction_summary": "workspace31_clean_1237/unlabeled_prediction/prediction_summary.json",
+    "prediction_tiles": "workspace31_clean_1237/unlabeled_prediction/tiles"
+  }
+}

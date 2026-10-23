@@ -1,0 +1,70 @@
+{
+  "mode": "mask",
+  "k": 3,
+  "encoder": "sam_vit_h",
+  "total_objects": 128,
+  "overall_accuracy": 0.71875,
+  "skipped_no_patch": 0,
+  "per_class": {
+    "房屋": {
+      "class_id": 0,
+      "count": 19,
+      "correct": 15,
+      "accuracy": 0.7894736842105263
+    },
+    "水域": {
+      "class_id": 1,
+      "count": 10,
+      "correct": 7,
+      "accuracy": 0.7
+    },
+    "树木": {
+      "class_id": 2,
+      "count": 27,
+      "correct": 14,
+      "accuracy": 0.5185185185185185
+    },
+    "田埂": {
+      "class_id": 3,
+      "count": 31,
+      "correct": 26,
+      "accuracy": 0.8387096774193549
+    },
+    "耕地": {
+      "class_id": 4,
+      "count": 41,
+      "correct": 30,
+      "accuracy": 0.7317073170731707
+    }
+  },
+  "confusion": {
+    "0": {
+      "0": 15,
+      "4": 3,
+      "2": 1
+    },
+    "1": {
+      "3": 1,
+      "1": 7,
+      "2": 2
+    },
+    "2": {
+      "2": 14,
+      "3": 4,
+      "4": 3,
+      "1": 6
+    },
+    "3": {
+      "3": 26,
+      "2": 3,
+      "1": 2
+    },
+    "4": {
+      "4": 30,
+      "2": 6,
+      "1": 2,
+      "3": 2,
+      "0": 1
+    }
+  }
+}

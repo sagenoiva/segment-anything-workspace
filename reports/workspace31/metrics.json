@@ -1,0 +1,291 @@
+{
+  "experiment": "total_gt_sam_hsi_slca_911",
+  "annotation_source": "F:\\桌面\\数据\\总\\GT.shp",
+  "dataset": {
+    "samples": 8253,
+    "groups": 3067,
+    "feature_dim": 16016,
+    "class_values": [
+      1,
+      2,
+      3,
+      7
+    ],
+    "class_counts": {
+      "1": 2520,
+      "2": 753,
+      "3": 2291,
+      "7": 2689
+    }
+  },
+  "model": {
+    "architecture": "slca_multilevel_sam_hsi",
+    "uses_raw_image_branch": false,
+    "uses_gat": false,
+    "hsi_mode": "separate",
+    "mixup_alpha": 0.0,
+    "parameters": 2575653,
+    "best_epoch": 15,
+    "actual_epochs": 47,
+    "best_train_loss": 0.22058682799140672
+  },
+  "split": {
+    "strategy": "annotation-group-isolated stratified 9/1/1",
+    "target_fractions": {
+      "training": 0.8,
+      "validation": 0.1,
+      "test": 0.1
+    },
+    "actual": {
+      "training": {
+        "samples": 6602,
+        "sample_fraction": 0.7999515327759602,
+        "groups": 2455
+      },
+      "validation": {
+        "samples": 825,
+        "sample_fraction": 0.0999636495819702,
+        "groups": 306
+      },
+      "test": {
+        "samples": 826,
+        "sample_fraction": 0.10008481764206956,
+        "groups": 306
+      }
+    },
+    "rows": [
+      {
+        "category": 1,
+        "groups": 923,
+        "train_groups": 739,
+        "validation_groups": 92,
+        "test_groups": 92,
+        "samples": 2520,
+        "train_samples": 2015,
+        "validation_samples": 252,
+        "test_samples": 253
+      },
+      {
+        "category": 2,
+        "groups": 218,
+        "train_groups": 174,
+        "validation_groups": 22,
+        "test_groups": 22,
+        "samples": 753,
+        "train_samples": 603,
+        "validation_samples": 75,
+        "test_samples": 75
+      },
+      {
+        "category": 3,
+        "groups": 985,
+        "train_groups": 789,
+        "validation_groups": 98,
+        "test_groups": 98,
+        "samples": 2291,
+        "train_samples": 1832,
+        "validation_samples": 229,
+        "test_samples": 230
+      },
+      {
+        "category": 7,
+        "groups": 941,
+        "train_groups": 753,
+        "validation_groups": 94,
+        "test_groups": 94,
+        "samples": 2689,
+        "train_samples": 2152,
+        "validation_samples": 269,
+        "test_samples": 268
+      }
+    ]
+  },
+  "metrics": {
+    "training": {
+      "accuracy": 0.9866707058467131,
+      "balanced_accuracy": 0.9877948929711093,
+      "macro_f1": 0.9850294673507028,
+      "per_class": {
+        "1": {
+          "precision": 0.9964485032978183,
+          "recall": 0.9746898263027295,
+          "f1": 0.985449071751129,
+          "support": 2015
+        },
+        "2": {
+          "precision": 0.9630225080385852,
+          "recall": 0.9933665008291874,
+          "f1": 0.9779591836734695,
+          "support": 603
+        },
+        "3": {
+          "precision": 0.9805300162249865,
+          "recall": 0.9896288209606987,
+          "f1": 0.9850584080412931,
+          "support": 1832
+        },
+        "7": {
+          "precision": 0.9898148148148148,
+          "recall": 0.9934944237918215,
+          "f1": 0.9916512059369201,
+          "support": 2152
+        }
+      },
+      "confusion_matrix": [
+        [
+          1964,
+          8,
+          28,
+          15
+        ],
+        [
+          0,
+          599,
+          4,
+          0
+        ],
+        [
+          3,
+          9,
+          1813,
+          7
+        ],
+        [
+          4,
+          6,
+          4,
+          2138
+        ]
+      ]
+    },
+    "validation": {
+      "accuracy": 0.8703030303030304,
+      "balanced_accuracy": 0.8442518262046353,
+      "macro_f1": 0.8449890463565936,
+      "per_class": {
+        "1": {
+          "precision": 0.8492063492063492,
+          "recall": 0.8492063492063492,
+          "f1": 0.8492063492063493,
+          "support": 252
+        },
+        "2": {
+          "precision": 0.7432432432432432,
+          "recall": 0.7333333333333333,
+          "f1": 0.738255033557047,
+          "support": 75
+        },
+        "3": {
+          "precision": 0.8247863247863247,
+          "recall": 0.8427947598253275,
+          "f1": 0.8336933045356372,
+          "support": 229
+        },
+        "7": {
+          "precision": 0.9660377358490566,
+          "recall": 0.9516728624535316,
+          "f1": 0.9588014981273408,
+          "support": 269
+        }
+      },
+      "confusion_matrix": [
+        [
+          214,
+          9,
+          24,
+          5
+        ],
+        [
+          10,
+          55,
+          9,
+          1
+        ],
+        [
+          23,
+          10,
+          193,
+          3
+        ],
+        [
+          5,
+          0,
+          8,
+          256
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 0.8571428571428571,
+      "balanced_accuracy": 0.8256650541757615,
+      "macro_f1": 0.8215329707930898,
+      "per_class": {
+        "1": {
+          "precision": 0.8760330578512396,
+          "recall": 0.8379446640316206,
+          "f1": 0.8565656565656565,
+          "support": 253
+        },
+        "2": {
+          "precision": 0.6419753086419753,
+          "recall": 0.6933333333333334,
+          "f1": 0.6666666666666667,
+          "support": 75
+        },
+        "3": {
+          "precision": 0.8378378378378378,
+          "recall": 0.808695652173913,
+          "f1": 0.8230088495575221,
+          "support": 230
+        },
+        "7": {
+          "precision": 0.9181494661921709,
+          "recall": 0.9626865671641791,
+          "f1": 0.9398907103825136,
+          "support": 268
+        }
+      },
+      "confusion_matrix": [
+        [
+          212,
+          17,
+          19,
+          5
+        ],
+        [
+          8,
+          52,
+          12,
+          3
+        ],
+        [
+          17,
+          12,
+          186,
+          15
+        ],
+        [
+          5,
+          0,
+          5,
+          258
+        ]
+      ]
+    }
+  },
+  "mean_validation_source_attention": {
+    "patch": 0.026931175962090492,
+    "block01": 0.12932738661766052,
+    "block08": 0.26525071263313293,
+    "block16": 0.26162219047546387,
+    "block24": 0.1676717847585678,
+    "block32": 0.08969112485647202,
+    "neck": 0.059505850076675415
+  },
+  "outputs": {
+    "model": "E:\\code_python\\orbook\\segment-anything\\workspace31_clean_1237\\model\\slca_multilevel_911.pt",
+    "split_indices": "E:\\code_python\\orbook\\segment-anything\\workspace31_clean_1237\\model\\split_indices.npz",
+    "loss_curve": "E:\\code_python\\orbook\\segment-anything\\workspace31_clean_1237\\model\\loss_accuracy.png",
+    "split_summary": "E:\\code_python\\orbook\\segment-anything\\workspace31_clean_1237\\model\\split_summary.csv"
+  }
+}

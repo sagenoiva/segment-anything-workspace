@@ -1,0 +1,68 @@
+{
+  "experiment": "full_overlap_sam_12class_prediction",
+  "model": "workspace33_clean_12class/model/slca_multilevel_911.pt",
+  "sam_overlap": {
+    "core_size": 512,
+    "context_pixels": 64,
+    "window_count": 156,
+    "nonempty_window_count": 92,
+    "points_per_side": 40,
+    "pred_iou_thresh": 0.7,
+    "stability_score_thresh": 0.4,
+    "box_nms_thresh": 0.9,
+    "min_mask_region_area": 100,
+    "deoverlap_min_retention_ratio": 0.01
+  },
+  "classification": {
+    "processed_masks": 23772,
+    "owned_instances": 15394,
+    "class_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "valid_pixels": 17567488,
+    "covered_valid_pixels": 17402271,
+    "coverage_fraction_of_valid": 0.9905952974039316,
+    "mean_confidence_on_valid": 0.618848443031311
+  },
+  "seams": {
+    "vertical_mismatch_ratio": 0.035383665912363714,
+    "vertical_reference_ratio": 0.026605315163849806,
+    "horizontal_mismatch_ratio": 0.031368259224219486,
+    "horizontal_reference_ratio": 0.026869985842378482
+  },
+  "class_area_km2": {
+    "1": 903.973,
+    "2": 190.688,
+    "3": 379.358,
+    "4": 31.249,
+    "5": 28.737,
+    "7": 281.496,
+    "8": 542.489,
+    "9": 85.796,
+    "10": 193.03,
+    "11": 27.512,
+    "12": 7.665,
+    "13": 1.523
+  },
+  "outputs": {
+    "class_map_tif": "workspace34_full_overlap_prediction/full_prediction/full_predicted_classes_masked.tif",
+    "confidence_tif": "workspace34_full_overlap_prediction/full_prediction/full_confidence_masked.tif",
+    "instance_tif": "workspace34_full_overlap_prediction/full_prediction/full_instance_ids_masked.tif",
+    "valid_mask_tif": "workspace34_full_overlap_prediction/full_prediction/valid_data_mask.tif",
+    "overlay_png": "workspace34_full_overlap_prediction/full_prediction/full_overlay_60pct_masked.png",
+    "panel_png": "workspace34_full_overlap_prediction/full_prediction/full_prediction_panel_masked.png",
+    "class_area_csv": "workspace34_full_overlap_prediction/full_prediction/class_area_summary.csv",
+    "summary": "workspace34_full_overlap_prediction/full_prediction/postprocess_summary.json"
+  }
+}

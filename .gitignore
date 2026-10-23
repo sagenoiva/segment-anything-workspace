@@ -40,3 +40,40 @@ _darcs
 **/node_modules
 yarn.lock
 package-lock.json
+
+# local Python environment and editor state
+.venv/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+
+# downloaded model weights and derived tensors
+*.pt
+*.npz
+*.data
+
+# geospatial inputs, intermediate rasters and rendered results
+*.tif
+*.tiff
+*.tfw
+*.ovr
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.geojson
+*.gpkg
+
+# large prediction and split tables
+*_predictions.csv
+*probabilities.csv
+split_assignments.csv
+manifest.json

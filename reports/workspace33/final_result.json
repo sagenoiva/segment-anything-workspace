@@ -1,0 +1,96 @@
+{
+  "experiment": "workspace33_model_structure_rerun",
+  "fixed_split": {
+    "training": 9301,
+    "validation": 1161,
+    "test": 1162
+  },
+  "models": {
+    "SLCA": {
+      "seeds": 2,
+      "validation_macro_f1": 0.675096,
+      "test_accuracy": 0.702668,
+      "test_balanced_accuracy": 0.584766,
+      "test_macro_f1": 0.571036,
+      "merged_farmland_precision": 0.886970,
+      "merged_farmland_recall": 0.871864,
+      "merged_farmland_f1": 0.879348
+    },
+    "PlainMLP": {
+      "seeds": 1,
+      "validation_macro_f1": 0.625179,
+      "test_accuracy": 0.708262,
+      "test_balanced_accuracy": 0.584182,
+      "test_macro_f1": 0.585696,
+      "merged_farmland_precision": 0.891941,
+      "merged_farmland_recall": 0.872760,
+      "merged_farmland_f1": 0.882246
+    },
+    "QueryToken": {
+      "seeds": 1,
+      "validation_macro_f1": 0.593813,
+      "test_accuracy": 0.654045,
+      "test_balanced_accuracy": 0.478567,
+      "test_macro_f1": 0.495762,
+      "merged_farmland_precision": 0.830123,
+      "merged_farmland_recall": 0.849462,
+      "merged_farmland_f1": 0.839681
+    },
+    "GAT": {
+      "seeds": 3,
+      "validation_macro_f1": 0.571650,
+      "test_accuracy": 0.731497,
+      "test_balanced_accuracy": 0.578129,
+      "test_macro_f1": 0.576578,
+      "merged_farmland_precision": 0.892139,
+      "merged_farmland_recall": 0.888889,
+      "merged_farmland_f1": 0.890487
+    },
+    "ResNet50+HSI": {
+      "seeds": 1,
+      "validation_macro_f1": 0.554362,
+      "test_accuracy": 0.620482,
+      "test_balanced_accuracy": 0.472519,
+      "test_macro_f1": 0.460208,
+      "merged_farmland_precision": 0.855357,
+      "merged_farmland_recall": 0.858423,
+      "merged_farmland_f1": 0.856887
+    },
+    "ResNet50-only": {
+      "seeds": 1,
+      "validation_macro_f1": 0.540889,
+      "test_accuracy": 0.620482,
+      "test_balanced_accuracy": 0.482039,
+      "test_macro_f1": 0.497199,
+      "merged_farmland_precision": 0.846831,
+      "merged_farmland_recall": 0.862007,
+      "merged_farmland_f1": 0.854352
+    },
+    "ResNet50-finetuned+HSI": {
+      "seeds": 1,
+      "validation_macro_f1": 0.508101,
+      "test_accuracy": 0.621343,
+      "test_balanced_accuracy": 0.454790,
+      "test_macro_f1": 0.460500,
+      "merged_farmland_precision": 0.849732,
+      "merged_farmland_recall": 0.851254,
+      "merged_farmland_f1": 0.850492
+    },
+    "ResNet50-finetuned-only": {
+      "seeds": 1,
+      "validation_macro_f1": 0.442677,
+      "test_accuracy": 0.581756,
+      "test_balanced_accuracy": 0.412716,
+      "test_macro_f1": 0.430428,
+      "merged_farmland_precision": 0.784983,
+      "merged_farmland_recall": 0.824373,
+      "merged_farmland_f1": 0.804196
+    }
+  },
+  "conclusion": "GAT gives the best average test accuracy and merged farmland F1, but its validation macro-F1 is lower than SLCA and its macro-F1 varies by seed. Frozen and layer4-finetuned ImageNet ResNet50 features perform substantially worse than SAM features. No structure is consistently best across all metrics.",
+  "outputs": {
+    "by_run": "workspace33_clean_12class/model_comparison/comparison_by_run.csv",
+    "mean": "workspace33_clean_12class/model_comparison/comparison_mean.csv",
+    "chart": "workspace33_clean_12class/model_comparison/test_metrics_comparison.png"
+  }
+}

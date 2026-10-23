@@ -1,0 +1,46 @@
+{
+  "model": "E:\\code_python\\orbook\\segment-anything\\workspace33_clean_12class\\model\\slca_multilevel_911.pt",
+  "segmentation_dir": "E:\\code_python\\orbook\\segment-anything\\workspace34_full_overlap_prediction\\overlap_mask",
+  "processed_tiles": 92,
+  "processed_masks": 23772,
+  "written_owned_masks": 15394,
+  "class_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "coverage_pixels": 25307952,
+  "coverage_fraction": 0.6616699181141399,
+  "class_pixel_counts": {
+    "1": 5884096,
+    "2": 1498787,
+    "3": 2469294,
+    "4": 203418,
+    "5": 187055,
+    "7": 1832301,
+    "8": 5014654,
+    "9": 558462,
+    "10": 7421000,
+    "11": 179081,
+    "12": 49891,
+    "13": 9913
+  },
+  "mean_confidence_in_coverage": 0.6029183864593506,
+  "outputs": {
+    "classes": "full_predicted_classes.tif",
+    "confidence": "full_confidence.tif",
+    "instances": "full_instance_ids.tif",
+    "overlay": "full_overlay_60pct.png",
+    "panel": "full_prediction_panel.png",
+    "mask_probabilities": "mask_probabilities.csv"
+  }
+}
